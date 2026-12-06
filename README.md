@@ -146,8 +146,9 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 
 <p align="center">
   <img src="https://img.shields.io/badge/UI%2FUX-Design-67E8C2?style=flat-square&labelColor=0D1524" alt="UI/UX Design"/>
+  <img src="https://img.shields.io/badge/Mobile-Development-67E8C2?style=flat-square&labelColor=0D1524" alt="Mobile Development"/>
+  <img src="https://img.shields.io/badge/Full--Stack-Development%20%7C%20Leveling%20Up-67E8C2?style=flat-square&labelColor=0D1524" alt="Full-Stack Development"/>
   <img src="https://img.shields.io/badge/Cybersecurity-Fundamentals-67E8C2?style=flat-square&labelColor=0D1524" alt="Cybersecurity Fundamentals"/>
-  <img src="https://img.shields.io/badge/Ethical-Hacking-67E8C2?style=flat-square&labelColor=0D1524" alt="Ethical Hacking"/>
 </p>
 
 ---
