@@ -51,9 +51,6 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
   <img src="https://www.gitskins.com/api/section/stack?username=yoz0816&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yoz0816&theme=github-dark&mode=dark" alt="yoz's GitHub Trophies" />
-</p>
-<p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yoz0816&theme=github-dark&mode=dark" alt="yoz0816's Activity Graph" />
 </p>
 
