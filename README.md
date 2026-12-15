@@ -78,8 +78,9 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 ### ⚙️ Backend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Technologies"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,django" alt="Backend Technologies"/>
 </p>
+
 
 ### 🗄️ Databases
 
