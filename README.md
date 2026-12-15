@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=67E8C2&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Aspiring+Mobile+App+Developer;Software+Engineering+Student;Building+Modern+Software+Solutions" alt="Typing Introduction"/>
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yoz0816/yoz0816/main/assets/developer-banner.png"
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif"
        width="100%"
        alt="Developer Banner"/>
 </p>
@@ -55,7 +55,9 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yoz0816&bg_color=0D1524&color=67E8C2&line=67E8C2&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
+  <img height="280em"
+       src="https://www.gitskins.com/api/section/heatmap?username=yoz0816&theme=github-dark&mode=dark"
+       alt="Yoz's GitHub Contribution Heatmap"/>
 </p>
 
 
