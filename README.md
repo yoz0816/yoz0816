@@ -1,15 +1,17 @@
+
 <h1 align="center">Hey 👋, I'm Yoz!</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=67E8C2&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Aspiring+Mobile+App+Developer;Software+Engineering+Student;Building+Modern+Software+Solutions" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=67E8C2&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Aspiring+Mobile+App+Developer;Software+Engineering+Student;Building+Modern+Software+Solutions" alt="Typing Introduction"/>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yoz0816/yoz0816/main/assets/developer-banner.png"
+       width="100%"
+       alt="Developer Banner"/>
 </p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="100%" alt="Developer banner"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yoz0816&label=PROFILE%20VIEWS&color=67E8C2&style=flat-square" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=yoz0816&label=PROFILE%20VIEWS&color=67E8C2&style=flat-square" alt="Profile Views"/>
 </p>
 
 ---
@@ -41,16 +43,19 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 
 ---
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Activity & Statistics
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=yoz0816&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yoz0816's GitHub Streak"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=yoz0816&show_icons=true&hide_border=true&bg_color=0D1524&title_color=67E8C2&icon_color=67E8C2&text_color=FFFFFF&rank_icon=github" height="180" alt="GitHub Statistics"/>
+  <img src="https://streak-stats.demolab.com/?user=yoz0816&theme=transparent&hide_border=true&background=0D1524&ring=67E8C2&fire=67E8C2&currStreakLabel=67E8C2&sideLabels=FFFFFF&dates=AAAAAA" height="180" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=yoz0816&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> 
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoz0816&layout=compact&hide_border=true&bg_color=0D1524&title_color=67E8C2&text_color=FFFFFF" height="160" alt="Top Languages"/>
+</p>
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yoz0816&theme=github-dark&mode=dark" alt="yoz0816's Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yoz0816&bg_color=0D1524&color=67E8C2&line=67E8C2&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
 </p>
 
 
@@ -59,81 +64,37 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 ### 💻 Programming Languages
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp" alt="Programming Languages"/>
 </p>
 
 ### 🎨 Frontend Development
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" alt="Frontend Technologies"/>
 </p>
 
 ### ⚙️ Backend Development
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" alt="Backend Technologies"/>
 </p>
 
 ### 🗄️ Databases
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" alt="Databases"/>
 </p>
 
 ### 📱 Mobile Development
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,android" alt="Mobile Technologies"/>
 </p>
 
-### ☁️ DevOps & Cloud
+### 🔧 Tools & Development Environment
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="48" height="48"/>
-</p>
-
-### 🔧 Development Tools
-
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48"/>
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="48" height="48"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-original.svg" alt="Visual Studio" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,linux,docker" alt="Development Tools"/>
 </p>
 
 ---
@@ -141,31 +102,29 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 ## 🌱 Currently Exploring
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Mobile-Development-67E8C2?style=flat-square&labelColor=0D1524" alt="Mobile Development"/>
-  <img src="https://img.shields.io/badge/Full--Stack-Development%20%7C%20Leveling%20Up-67E8C2?style=flat-square&labelColor=0D1524" alt="Full-Stack Development"/>
-   <img src="https://img.shields.io/badge/UI%2FUX-Design-67E8C2?style=flat-square&labelColor=0D1524" alt="UI/UX Design"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-Fundamentals-67E8C2?style=flat-square&labelColor=0D1524" alt="Cybersecurity Fundamentals"/>
+  <img src="https://img.shields.io/badge/Full--Stack-Development%20%7C%20Leveling%20Up-67E8C2?style=for-the-badge&labelColor=0D1524" alt="Full-Stack Development"/>
+  <img src="https://img.shields.io/badge/Mobile-App%20Development-67E8C2?style=for-the-badge&labelColor=0D1524" alt="Mobile Development"/>
+  <img src="https://img.shields.io/badge/UI%2FUX-Design-67E8C2?style=for-the-badge&labelColor=0D1524" alt="UI/UX Design"/>
 </p>
+
 
 ---
 
-## 🔗 Connect With Me
+## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yohannes-zeru-109707397/" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="42" height="42"/>
+  <a href="https://www.linkedin.com/in/yohannes-zeru-109707397/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-67E8C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1524" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/yo_0_8/" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Instagram.svg" alt="Instagram" width="42" height="42"/>
+  <a href="mailto:johnzeru73@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-67E8C2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1524" alt="Email"/>
   </a>
-  &nbsp;&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=johnzeru73@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="42" height="42"/>
+  <a href="https://www.instagram.com/yo_0_8/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-67E8C2?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1524" alt="Instagram"/>
   </a>
 </p>
 
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1524,100:67E8C2&height=120&section=footer" width="100%" alt="Footer banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1524,100:67E8C2&height=120&section=footer" width="100%" alt="Footer"/>
 </p>
