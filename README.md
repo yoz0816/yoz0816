@@ -47,9 +47,9 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
   <img src="https://streak-stats.demolab.com/?user=yoz0816&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yoz0816's GitHub Streak"  />
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=yoz0816&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+</p> 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=yoz0816&theme=github-dark&mode=dark" alt="yoz's GitHub Trophies" />
 </p>
