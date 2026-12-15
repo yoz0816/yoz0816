@@ -102,12 +102,13 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 
 ---
 
+
 ## 🌱 Currently Exploring
 
 <p align="center">
   <img src="https://img.shields.io/badge/Full--Stack-Development%20%7C%20Leveling%20Up-67E8C2?style=for-the-badge&labelColor=0D1524" alt="Full-Stack Development"/>
   <img src="https://img.shields.io/badge/Mobile-App%20Development-67E8C2?style=for-the-badge&labelColor=0D1524" alt="Mobile Development"/>
-  <img src="https://img.shields.io/badge/UI%2FUX-Design-67E8C2?style=for-the-badge&labelColor=0D1524" alt="UI/UX Design"/>
+  <img src="https://img.shields.io/badge/Cybersecurity-Fundamentals-67E8C2?style=for-the-badge&labelColor=0D1524" alt="Cybersecurity Fundamentals"/>
 </p>
 
 
