@@ -55,9 +55,11 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 </p>
 
 <p align="center">
-  <img height="280em"
-       src="https://www.gitskins.com/api/section/heatmap?username=yoz0816&theme=github-dark&mode=dark"
-       alt="Yoz's GitHub Contribution Heatmap"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yoz0816/yoz0816/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yoz0816/yoz0816/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/yoz0816/yoz0816/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
 </p>
 
 
