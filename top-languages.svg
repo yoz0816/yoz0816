@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180">
+<rect x="1" y="1" width="493" height="178" rx="10" fill="#0D1524" stroke="#26364D"/>
+<text x="22" y="30" fill="#67E8C2" font-size="17" font-weight="700" text-anchor="start">Most Used Languages</text>
+<path d="M22 43H473" stroke="#26364D"/>
+<rect x="22.00" y="58" width="138.43" height="7" fill="#67E8C2"/>
+<rect x="160.43" y="58" width="122.75" height="7" fill="#4F8FEA"/>
+<rect x="283.17" y="58" width="89.01" height="7" fill="#C792EA"/>
+<rect x="372.18" y="58" width="77.92" height="7" fill="#F6C177"/>
+<rect x="450.10" y="58" width="13.00" height="7" fill="#E06C75"/>
+<rect x="463.09" y="58" width="9.91" height="7" fill="#8BD5CA"/>
+<circle cx="24" cy="90" r="4" fill="#67E8C2"/>
+<text x="36" y="94" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="start">Java</text>
+<text x="234" y="94" fill="#A8B3C7" font-size="10" font-weight="500" text-anchor="end">30.7%</text>
+<circle cx="254" cy="90" r="4" fill="#4F8FEA"/>
+<text x="266" y="94" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="start">JavaScript</text>
+<text x="464" y="94" fill="#A8B3C7" font-size="10" font-weight="500" text-anchor="end">27.2%</text>
+<circle cx="24" cy="117" r="4" fill="#C792EA"/>
+<text x="36" y="121" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="start">CSS</text>
+<text x="234" y="121" fill="#A8B3C7" font-size="10" font-weight="500" text-anchor="end">19.7%</text>
+<circle cx="254" cy="117" r="4" fill="#F6C177"/>
+<text x="266" y="121" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="start">HTML</text>
+<text x="464" y="121" fill="#A8B3C7" font-size="10" font-weight="500" text-anchor="end">17.3%</text>
+<circle cx="24" cy="144" r="4" fill="#E06C75"/>
+<text x="36" y="148" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="start">Python</text>
+<text x="234" y="148" fill="#A8B3C7" font-size="10" font-weight="500" text-anchor="end">2.9%</text>
+<circle cx="254" cy="144" r="4" fill="#8BD5CA"/>
+<text x="266" y="148" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="start">C++</text>
+<text x="464" y="148" fill="#A8B3C7" font-size="10" font-weight="500" text-anchor="end">2.2%</text>
+<text x="473" y="164" fill="#A8B3C7" font-size="8" font-weight="400" text-anchor="end">By repository language bytes · Top 6</text>
+</svg>

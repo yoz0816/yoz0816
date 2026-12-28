@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180">
+<rect x="1" y="1" width="493" height="178" rx="10" fill="#0D1524" stroke="#26364D"/>
+<text x="22" y="30" fill="#67E8C2" font-size="17" font-weight="700" text-anchor="start">GitHub Statistics</text>
+<text x="473" y="29" fill="#A8B3C7" font-size="10" font-weight="600" text-anchor="end">YOZ0816</text>
+<path d="M22 43H473" stroke="#26364D"/>
+<text x="25" y="83" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="start">9</text>
+<text x="25" y="102" fill="#A8B3C7" font-size="9" font-weight="600" text-anchor="start">PUBLIC REPOSITORIES</text>
+<text x="265" y="83" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="start">1</text>
+<text x="265" y="102" fill="#A8B3C7" font-size="9" font-weight="600" text-anchor="start">TOTAL STARS</text>
+<text x="25" y="139" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="start">0</text>
+<text x="25" y="158" fill="#A8B3C7" font-size="9" font-weight="600" text-anchor="start">TOTAL FORKS</text>
+<text x="265" y="139" fill="#FFFFFF" font-size="25" font-weight="700" text-anchor="start">2</text>
+<text x="265" y="158" fill="#A8B3C7" font-size="9" font-weight="600" text-anchor="start">FOLLOWERS</text>
+<text x="473" y="164" fill="#A8B3C7" font-size="8" font-weight="400" text-anchor="end">Last updated 2026-12-28 UTC</text>
+</svg>
