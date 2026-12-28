@@ -46,12 +46,12 @@ I'm a **Full-Stack Developer** passionate about designing and building modern we
 ## 📊 GitHub Activity & Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yoz0816&show_icons=true&hide_border=true&bg_color=0D1524&title_color=67E8C2&icon_color=67E8C2&text_color=FFFFFF&rank_icon=github" height="180" alt="GitHub Statistics"/>
+  <img src="./github-stats.svg" height="180" alt="GitHub Statistics"/>
   <img src="https://streak-stats.demolab.com/?user=yoz0816&theme=transparent&hide_border=true&background=0D1524&ring=67E8C2&fire=67E8C2&currStreakLabel=67E8C2&sideLabels=FFFFFF&dates=AAAAAA" height="180" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoz0816&layout=compact&hide_border=true&bg_color=0D1524&title_color=67E8C2&text_color=FFFFFF" height="160" alt="Top Languages"/>
+  <img src="./top-languages.svg" height="180" alt="Top Languages"/>
 </p>
 
 <p align="center">
